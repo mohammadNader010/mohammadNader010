@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Mohammad Nader Alhatahta
 
-<!--
-**mohammadNader010/mohammadNader010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend & Mobile Developer experienced in building cross-platform applications using React Native and Flutter.
 
-Here are some ideas to get you started:
+- Freelance development experience
+- Strong interest in backend development and databases
+- Currently learning SQL and Spring Boot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies
+React Native | Flutter | Dart | JavaScript | SQL | Spring Boot
+
+## Languages
+Arabic (Native) • English (C1)
+
+## Reach Me
+- LinkedIn: https://www.linkedin.com/in/mohammed-alhatahta-b671863ab
+- Email: mohammed010nader1@gmail.com
